@@ -1,0 +1,665 @@
+/* ================================
+   RESET & GLOBAL STYLES
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f3ed;
+    color: #2d241f;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+section {
+    padding: 100px 8%;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    line-height: 1.2;
+}
+
+
+/* ================================
+   NAVBAR
+================================ */
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1400px;
+    margin: auto;
+    padding: 25px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 0.95rem;
+    transition: opacity 0.3s ease;
+}
+
+.nav-links a:hover {
+    opacity: 0.6;
+}
+
+.nav-button {
+    padding: 11px 22px;
+    border: 1px solid #2d241f;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.nav-button:hover {
+    background-color: #2d241f;
+    color: #f7f3ed;
+}
+
+
+/* ================================
+   HERO
+================================ */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            rgba(45, 36, 31, 0.45),
+            rgba(45, 36, 31, 0.55)
+        ),
+        url("https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=2000&q=85");
+
+    background-size: cover;
+    background-position: center;
+
+    color: #ffffff;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.location {
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: clamp(3.5rem, 7vw, 6.5rem);
+    font-weight: 600;
+    letter-spacing: -4px;
+    margin-bottom: 30px;
+}
+
+.hero-text {
+    max-width: 520px;
+    font-size: 1.15rem;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.primary-button {
+    background-color: #f7f3ed;
+    color: #2d241f;
+}
+
+.primary-button:hover {
+    transform: translateY(-3px);
+}
+
+.secondary-button {
+    border: 1px solid #ffffff;
+    color: #ffffff;
+}
+
+.secondary-button:hover {
+    background-color: #ffffff;
+    color: #2d241f;
+}
+
+
+/* ================================
+   SECTION HEADINGS
+================================ */
+
+.section-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+section h2 {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    letter-spacing: -2px;
+    margin-bottom: 30px;
+}
+
+
+/* ================================
+   ABOUT
+================================ */
+
+.about {
+    background-color: #f7f3ed;
+}
+
+.about-content {
+    max-width: 800px;
+}
+
+.about-content p:last-child {
+    font-size: 1.15rem;
+    max-width: 700px;
+}
+
+
+/* ================================
+   HOMEPAGE MENU
+================================ */
+
+.menu {
+    background-color: #e9dfd2;
+}
+
+.menu > h2 {
+    max-width: 700px;
+}
+
+.menu-categories {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.menu-category {
+    background-color: #f7f3ed;
+    border-radius: 24px;
+    overflow: hidden;
+    transition: transform 0.4s ease;
+}
+
+.menu-category:hover {
+    transform: translateY(-6px);
+}
+
+.menu-category-image {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+}
+
+.beverage-image {
+    background-image: url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=85");
+}
+
+.italian-image {
+    background-image: url("https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1200&q=85");
+}
+
+.brunch-image {
+    background-image: url("https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1200&q=85");
+}
+
+.dessert-image {
+    background-image: url("https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=1200&q=85");
+}
+
+.menu-category-content {
+    padding: 30px;
+}
+
+.category-number {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #8b7768;
+    margin-bottom: 12px;
+}
+
+.menu-category-content h3 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.menu-category-content > p:not(.category-number) {
+    color: #6c5c52;
+    max-width: 450px;
+    margin-bottom: 22px;
+}
+
+.menu-link {
+    font-weight: 700;
+    border-bottom: 1px solid #2d241f;
+    padding-bottom: 4px;
+    transition: opacity 0.3s ease;
+}
+
+.menu-link:hover {
+    opacity: 0.55;
+}
+
+.full-menu-button {
+    text-align: center;
+    margin-top: 55px;
+}
+
+.full-menu-button .primary-button {
+    background-color: #2d241f;
+    color: #f7f3ed;
+}
+
+.full-menu-button .primary-button:hover {
+    background-color: #4a3b32;
+}
+
+
+/* ================================
+   GALLERY
+================================ */
+
+.gallery {
+    background-color: #f7f3ed;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.gallery-item {
+    height: 350px;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #d6c8b8;
+    position: relative;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.03);
+}
+
+
+/* ================================
+   REVIEWS
+================================ */
+
+.reviews {
+    background-color: #2d241f;
+    color: #f7f3ed;
+}
+
+.review-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.review-card {
+    padding: 35px;
+    border: 1px solid rgba(247, 243, 237, 0.25);
+    border-radius: 20px;
+}
+
+.review-card p {
+    font-size: 1.05rem;
+    margin-bottom: 25px;
+}
+
+.review-card h4 {
+    font-size: 1rem;
+    margin-bottom: 4px;
+}
+
+.review-card span {
+    color: #cbbcaf;
+    font-size: 0.9rem;
+}
+
+
+/* ================================
+   CONTACT
+================================ */
+
+.contact {
+    text-align: center;
+    background-color: #e9dfd2;
+}
+
+.contact p {
+    margin-bottom: 15px;
+}
+
+.contact .primary-button {
+    margin-top: 20px;
+    background-color: #2d241f;
+    color: #f7f3ed;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+footer {
+    padding: 50px 8%;
+    text-align: center;
+    background-color: #2d241f;
+    color: #f7f3ed;
+}
+
+footer h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-bottom: 8px;
+    color: #cbbcaf;
+}
+
+
+/* ================================
+   FULL MENU PAGE
+================================ */
+
+.menu-hero {
+    min-height: 70vh;
+    padding-top: 180px;
+    padding-bottom: 100px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            rgba(45, 36, 31, 0.48),
+            rgba(45, 36, 31, 0.68)
+        ),
+        url("https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=2000&q=85");
+
+    background-size: cover;
+    background-position: center;
+
+    color: #f7f3ed;
+}
+
+.menu-hero h1 {
+    font-size: clamp(4rem, 8vw, 7rem);
+    letter-spacing: -4px;
+    margin-bottom: 25px;
+}
+
+.menu-hero > p:last-child {
+    max-width: 550px;
+    font-size: 1.15rem;
+    color: #f1e8df;
+}
+
+
+/* MENU SECTIONS */
+
+.full-menu-section {
+    background-color: #f7f3ed;
+}
+
+.menu-heading {
+    max-width: 700px;
+    margin-bottom: 55px;
+}
+
+.menu-heading h2 {
+    margin-bottom: 15px;
+}
+
+.menu-heading > p:last-child {
+    color: #6c5c52;
+    font-size: 1.05rem;
+}
+
+
+/* FOOD ITEMS */
+
+.full-menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0 60px;
+    max-width: 1100px;
+}
+
+.food-item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 25px;
+
+    padding: 28px 0;
+
+    border-bottom: 1px solid rgba(45, 36, 31, 0.18);
+
+    transition: padding-left 0.3s ease;
+}
+
+.food-item:hover {
+    padding-left: 8px;
+}
+
+.food-item h3 {
+    font-size: 1.25rem;
+    margin-bottom: 7px;
+}
+
+.food-item p {
+    color: #6c5c52;
+    font-size: 0.95rem;
+    max-width: 350px;
+}
+
+.food-item span {
+    flex-shrink: 0;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+
+/* DIFFERENT MENU SECTIONS */
+
+.italian-menu {
+    background-color: #e9dfd2 !important;
+}
+
+.dessert-menu {
+    background-color: #f7f3ed !important;
+}
+
+
+/* FINAL CTA */
+
+.menu-cta {
+    text-align: center;
+    background-color: #e9dfd2;
+}
+
+.menu-cta h2 {
+    margin-bottom: 15px;
+}
+
+.menu-cta > p:not(.section-label) {
+    margin-bottom: 30px;
+    color: #6c5c52;
+}
+
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .menu-categories,
+    .full-menu-grid,
+    .review-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    section {
+        padding: 75px 6%;
+    }
+
+    .navbar {
+        padding: 20px 6%;
+    }
+
+    .nav-button {
+        padding: 9px 16px;
+        font-size: 0.85rem;
+    }
+
+    .hero {
+        min-height: 90vh;
+    }
+
+    .hero h1 {
+        font-size: 3.2rem;
+    }
+
+    .hero-text {
+        font-size: 1rem;
+    }
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item {
+        height: 280px;
+    }
+
+    section h2 {
+        font-size: 2.7rem;
+    }
+
+    .menu-category-image {
+        height: 250px;
+    }
+
+    .menu-category-content {
+        padding: 25px;
+    }
+
+    .menu-category-content h3 {
+        font-size: 1.7rem;
+    }
+
+    .menu-hero {
+        min-height: 60vh;
+        padding-top: 150px;
+        padding-bottom: 80px;
+    }
+
+    .menu-hero h1 {
+        font-size: 4rem;
+        letter-spacing: -2px;
+    }
+
+    .food-item {
+        gap: 15px;
+    }
+
+    .food-item h3 {
+        font-size: 1.1rem;
+    }
+
+    .food-item p {
+        font-size: 0.9rem;
+    }
+}
+
